@@ -1,0 +1,724 @@
+/* ==============================
+   GOOGLE FONTS
+============================== */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+
+/* ==============================
+   RESET & GLOBAL
+============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff9f7;
+    color: #3c1d2a;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+
+/* ==============================
+   NAVBAR
+============================== */
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: linear-gradient(
+        135deg,
+        #210713,
+        #571631,
+        #8c2f59
+    );
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo i {
+    font-size: 35px;
+    color: #f6ca76;
+}
+
+.logo h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    color: white;
+}
+
+
+/* NAV LINKS */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f6ca76;
+}
+
+
+/* NAV BUTTON */
+.nav-btn {
+    padding: 12px 25px;
+    border-radius: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #f9dc9a,
+        #d9a644
+    );
+
+    color: #3b1023;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(246, 202, 118, 0.4);
+}
+
+
+/* ==============================
+   HERO BANNER
+============================== */
+.hero {
+    min-height: 88vh;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 8%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(30, 4, 16, 0.95),
+            rgba(89, 20, 51, 0.80),
+            rgba(89, 20, 51, 0.20)
+        ),
+        url("images/product4.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.small-title {
+    color: #f6ca76;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 75px;
+    line-height: 1;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #f6ca76;
+}
+
+.hero-content > p:not(.small-title) {
+    color: #f8e9ef;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+
+/* ==============================
+   BUTTONS
+============================== */
+.main-btn,
+.order-btn {
+    display: inline-block;
+
+    padding: 14px 32px;
+
+    border-radius: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #c43e78,
+        #791f4b
+    );
+
+    color: white;
+    font-weight: 600;
+
+    box-shadow: 0 8px 20px rgba(121, 31, 75, 0.25);
+
+    transition: 0.3s;
+}
+
+.main-btn:hover,
+.order-btn:hover {
+    transform: translateY(-4px);
+
+    background: linear-gradient(
+        135deg,
+        #f6ca76,
+        #d49b37
+    );
+
+    color: #35101f;
+}
+
+
+/* ==============================
+   PRODUCTS SECTION
+============================== */
+.products {
+    padding: 100px 8%;
+
+    background: linear-gradient(
+        180deg,
+        #fffaf8,
+        #fcecf2,
+        #fffaf8
+    );
+}
+
+
+/* SECTION TITLE */
+.section-title {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.section-title p {
+    color: #a92f64;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.section-title h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    color: #481127;
+}
+
+
+/* ==============================
+   PRODUCT ROW
+============================== */
+.product-row {
+    max-width: 1200px;
+    margin: 0 auto 100px;
+
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+
+/* ALTERNATE IMAGE SIDE */
+.product-row.reverse {
+    flex-direction: row-reverse;
+}
+
+
+/* PRODUCT IMAGE */
+.product-image {
+    width: 50%;
+
+    padding: 15px;
+
+    background: white;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 20px 50px rgba(91, 20, 52, 0.18);
+
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 450px;
+
+    object-fit: contain;
+
+    background: white;
+
+    border-radius: 18px;
+
+    transition: 0.5s;
+}
+
+.product-image:hover img {
+    transform: scale(1.06);
+}
+
+
+/* PRODUCT TEXT */
+.product-info {
+    width: 50%;
+}
+
+.product-info span {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 75px;
+    font-weight: 700;
+
+    color: rgba(165, 45, 96, 0.15);
+}
+
+.product-info h2 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 46px;
+
+    color: #54162f;
+
+    margin-bottom: 20px;
+}
+
+.product-info p {
+    color: #72525f;
+
+    font-size: 16px;
+
+    line-height: 1.9;
+
+    margin-bottom: 30px;
+}
+
+
+/* ==============================
+   BEAUTY TIPS BIG CARD
+============================== */
+.beauty-tips {
+    width: 86%;
+    min-height: 650px;
+
+    margin: 30px auto 100px;
+
+    border-radius: 30px;
+
+    overflow: hidden;
+
+    background:
+        url("images/makeup-artist.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    box-shadow:
+        0 25px 60px rgba(50, 7, 27, 0.30);
+}
+
+
+/* DARK OVERLAY */
+.tips-overlay {
+    min-height: 650px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 70px 8%;
+
+    background: linear-gradient(
+        90deg,
+        rgba(32, 4, 17, 0.97) 0%,
+        rgba(78, 16, 45, 0.88) 50%,
+        rgba(78, 16, 45, 0.20) 100%
+    );
+}
+
+.tips-content {
+    max-width: 650px;
+}
+
+.tips-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 58px;
+
+    line-height: 1.1;
+
+    color: white;
+
+    margin-bottom: 25px;
+}
+
+.tips-content > p:not(.small-title) {
+    color: #f2dfe7;
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+
+/* TIPS LIST */
+.tips-list {
+    margin-bottom: 35px;
+}
+
+.tips-list div {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: white;
+
+    margin-bottom: 15px;
+}
+
+.tips-list i {
+    color: #f6ca76;
+}
+
+
+/* ==============================
+   ABOUT SECTION
+============================== */
+.about {
+    padding: 100px 10%;
+
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #fff6f8,
+        #f9dfe9
+    );
+}
+
+.about-text {
+    max-width: 850px;
+
+    margin: auto;
+
+    color: #72525f;
+
+    font-size: 17px;
+
+    line-height: 2;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+footer {
+    padding-top: 80px;
+
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        #16040d,
+        #3b0c23,
+        #6c1d44
+    );
+}
+
+.footer-container {
+    width: 86%;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        2fr 1fr 1.3fr 1fr;
+
+    gap: 50px;
+
+    padding-bottom: 60px;
+}
+
+
+/* FOOTER LOGO */
+.footer-logo {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+.footer-logo i {
+    font-size: 40px;
+
+    color: #f6ca76;
+}
+
+.footer-logo h2 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 35px;
+
+    color: #f6ca76;
+}
+
+.footer-brand p {
+    color: #dbc4ce;
+
+    line-height: 1.8;
+}
+
+
+/* FOOTER TITLES */
+.footer-container h3 {
+    color: #f6ca76;
+
+    margin-bottom: 25px;
+}
+
+
+/* FOOTER LINKS */
+.footer-links {
+    display: flex;
+
+    flex-direction: column;
+}
+
+.footer-links a {
+    color: #eadbe1;
+
+    margin-bottom: 12px;
+
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #f6ca76;
+
+    padding-left: 5px;
+}
+
+
+/* CONTACT */
+.footer-contact p {
+    color: #eadbe1;
+
+    margin-bottom: 15px;
+
+    line-height: 1.7;
+}
+
+.footer-contact i {
+    color: #f6ca76;
+
+    margin-right: 8px;
+}
+
+
+/* ==============================
+   SOCIAL ICONS
+============================== */
+.social-icons {
+    display: flex;
+
+    gap: 12px;
+}
+
+.social-icons a {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: white;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    border: 1px solid rgba(246, 202, 118, 0.5);
+
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #f6ca76;
+
+    color: #35101f;
+
+    transform: translateY(-5px);
+}
+
+
+/* ==============================
+   FOOTER BOTTOM
+============================== */
+.footer-bottom {
+    text-align: center;
+
+    padding: 22px;
+
+    border-top:
+        1px solid rgba(255, 255, 255, 0.12);
+
+    background:
+        rgba(0, 0, 0, 0.18);
+}
+
+.footer-bottom p {
+    color: #dbc4ce;
+
+    font-size: 14px;
+}
+
+
+/* ==============================
+   TABLET RESPONSIVE
+============================== */
+@media (max-width: 992px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 58px;
+    }
+
+    .product-row,
+    .product-row.reverse {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .product-image,
+    .product-info {
+        width: 100%;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 12px 5%;
+    }
+
+    .logo h2 {
+        font-size: 24px;
+    }
+
+    .logo i {
+        font-size: 28px;
+    }
+
+    .nav-btn {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 60px 6%;
+    }
+
+    .hero h1 {
+        font-size: 47px;
+    }
+
+    .section-title h2 {
+        font-size: 39px;
+    }
+
+    .products {
+        padding: 70px 6%;
+    }
+
+    .product-image img {
+        height: 320px;
+    }
+
+    .product-info h2 {
+        font-size: 38px;
+    }
+
+    .product-info span {
+        font-size: 60px;
+    }
+
+    .beauty-tips {
+        width: 92%;
+    }
+
+    .tips-overlay {
+        padding: 50px 7%;
+    }
+
+    .tips-content h2 {
+        font-size: 43px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
